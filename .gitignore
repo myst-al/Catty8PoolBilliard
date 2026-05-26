@@ -1,0 +1,83 @@
+# ==========================================================================
+# Catty8PoolBilliard — Unreal Engine 5.7 .gitignore
+# Based on UE official template + Visual Studio + Rider + JetBrains
+# ==========================================================================
+
+# ---- Unreal Engine generated folders ----
+# These are recreated from .uproject + Source/ on first compile.
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Plugins — only ignore generated subfolders, keep plugin source.
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/DerivedDataCache/
+
+# ---- IDE / OS junk ----
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---- Cooked / packaged output ----
+# These are produced by BuildCookRun; never source-of-truth.
+Cooked/
+Shipping/
+StagedBuilds/
+ArchivedBuilds/
+PackagedBuild*/
+*.target
+*.modules
+
+# ---- Crash / log artefacts ----
+*.dmp
+*.log
+*.tmp
+*.bak
+Crashes/
+
+# ---- Local user settings ----
+# UE writes per-user editor settings here; don't share between devs.
+Config/CrashReportClient.ini
+Saved/Config/
+
+# ---- Raw GLB source files (already imported as .uasset; redundant) ----
+# Uncomment if you want to skip shipping the source mesh files too.
+# Content/ImportedAssets/RawGLB/
+
+# ---- Local secret / env files ----
+.env
+.env.local
+*.secret
+
+# ---- Python bytecode (from ImportGLB.py + UE Python) ----
+__pycache__/
+*.pyc
+*.pyo
